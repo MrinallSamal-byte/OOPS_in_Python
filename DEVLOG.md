@@ -14,3 +14,4 @@
 - 2026-02-09: Quick skim of the recent work to make sure the notes are still accurate.
 - 2026-06-19: Re-checked a detail in the docs and confirmed it is correct.
 - 2026-12-31: verified the setup instructions on a fresh shell.
+- 2026-01-05: Small progress note: narrowed the next change down to a single file.
