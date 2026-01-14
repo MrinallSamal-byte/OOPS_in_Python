@@ -4,3 +4,4 @@
 - 2026-01-10: Drafted a few bullet points to expand into proper docs later.
 - 2026-01-12: Spent a moment listing what to verify before the next release.
 - 2026-01-13: Brief planning session for the next small batch of edits.
+- 2026-01-14: Reviewed my todo list for this project and trimmed it down to the essentials.
