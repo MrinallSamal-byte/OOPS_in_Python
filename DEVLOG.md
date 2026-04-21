@@ -16,3 +16,4 @@
 - 2026-12-31: verified the setup instructions on a fresh shell.
 - 2026-01-05: Small progress note: narrowed the next change down to a single file.
 - 2026-02-06: Spent a little time reviewing recent changes and checking nothing obvious was missed.
+- 2026-04-21: Flagged a duplicate sentence in the docs for a future tidy-up.
