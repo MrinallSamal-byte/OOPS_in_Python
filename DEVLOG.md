@@ -17,3 +17,4 @@
 - 2026-01-05: Small progress note: narrowed the next change down to a single file.
 - 2026-02-06: Spent a little time reviewing recent changes and checking nothing obvious was missed.
 - 2026-04-21: Flagged a duplicate sentence in the docs for a future tidy-up.
+- 2026-06-30: Reviewed pending ideas and picked one small one to try next.
