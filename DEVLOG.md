@@ -18,3 +18,4 @@
 - 2026-02-06: Spent a little time reviewing recent changes and checking nothing obvious was missed.
 - 2026-04-21: Flagged a duplicate sentence in the docs for a future tidy-up.
 - 2026-06-30: Reviewed pending ideas and picked one small one to try next.
+- 2026-07-09: Thought a bit about how to keep the README from growing too long.
